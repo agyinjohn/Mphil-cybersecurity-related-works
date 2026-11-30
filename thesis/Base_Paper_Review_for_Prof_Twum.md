@@ -216,16 +216,6 @@ As noted in Section 8.3, findings 2, 5 and 6 need qualification: finding 6 rests
 
 **Summary of my evaluation.** The base paper's architectural contribution, bringing LLM gateways under SIEM and SOC monitoring with layered detection, agrees with current security-operations guidance and fills a real gap: to my knowledge, no earlier peer-reviewed study does this. Its *performance* findings, however, are stronger than the related literature supports. Studies of anomaly detection and of the base-rate problem (Axelsson, 2000; Sommer and Paxson, 2010; Arp et al., 2022) predict that the reported precision and false-positive rate will not hold on realistic, diverse traffic. Prompt-injection detection research (Jacob et al., 2025; Liu et al., 2024) shows that fair comparison requires a common benchmark and low-FPR evaluation. The literature on jailbreaks (Wei et al., 2023; Shen et al., 2024) explains the semantic-mimicry weakness that the paper itself observes.
 
-**Research gaps arising from this review.** The review points to five gaps that my proposed study would address:
-
-1. **Semantic blind spot.** The size of the semantic blind spot of telemetry-only detection has not been measured on public data with training and test sources kept separate.
-2. **Value of a semantic stream.** The benefit of adding a text-based intent stream to the SIEM-integrated detector, and its cost on hard benign prompts, is unknown.
-3. **Fusion design.** How the two streams should be fused, and whether fusion beats the best single stream, has not been tested statistically.
-4. **Replication at realistic prevalence.** The base paper's results have not been replicated or assessed at realistic attack prevalence.
-5. **Robustness.** Generalisation to unseen attack families and robustness to evasion have not been examined.
-
-**Proposed topic:** *Dual-Stream Prompt Injection Detection for LLM Gateways: Fusing Telemetry Anomaly Detection with Semantic Intent Classification under Realistic Prevalence.*
-
 ## References
 
 Alahmadi, B. A., Axon, L. and Martinovic, I. (2022). 99% false positives: A qualitative study of SOC analysts' perspectives on security alarms. In: *Proceedings of the 31st USENIX Security Symposium*, pp. 2783–2800.
