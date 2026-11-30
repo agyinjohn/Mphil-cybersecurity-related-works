@@ -15,3 +15,5 @@
 | `References.md` | APA reference list for the earlier drafts | Reference only; verify before reuse |
 
 Rebuild Word files: `bash build.sh`
+
+Check any Markdown chapter against the writing-style rules (sentence length, banned words, -ly words, semicolons, em dashes, paragraph length): `python3 tools/stylecheck.py <file.md>`
