@@ -8,11 +8,11 @@ subtitle: "Detecting Prompt Injection Attacks in Generative AI Systems: A Hybrid
 | **Student** | John Agyin (Index No.: PG3200425) |
 | **Programme** | MPhil Cybersecurity, Department of Computer Science, KNUST |
 | **Supervisor** | Prof. F. Twum |
-| **Research topic** | Dual-Stream Prompt Injection Detection for LLM Gateways: Fusing Telemetry Anomaly Detection with Semantic Intent Classification under Realistic Prevalence |
+| **Research topic** | Dual-Stream Prompt Injection Detection for SIEM-Integrated LLM Gateways: Fusing Telemetry Anomaly Detection with Semantic Intent Classification |
 | **Base paper** | Alshammari, A. A. and Alsaleh, O. I. (2026). Detecting prompt injection attacks in generative AI systems: A hybrid SIEM and one-class SVM framework. *Electronics*, 15, 2242. https://doi.org/10.3390/electronics15112242 |
 | **Date** | December 2026 |
 
-## TOPIC OF YOUR BASE PAPER
+## TOPIC OF MY BASE PAPER
 
 The base paper is \"Detecting Prompt Injection Attacks in Generative AI Systems: A Hybrid SIEM and One-Class SVM Framework.\" Abdulrahman A. Alshammari and Omar I. Alsaleh of King Saud University, Saudi Arabia, wrote it. It appeared in *Electronics*, volume 15, article 2242, in May 2026 (DOI: 10.3390/​electronics15112242). I chose it because it links prompt injection detection to the work of a Security Operations Centre.
 
@@ -161,7 +161,7 @@ The authors draw seven findings:
 
 Section 8.3 qualifies three of these. Finding (f) rests on the arithmetic error in 8.3(d). Finding (b) depends on features that exist after the model answers, as 8.3(a) shows. The session part of finding (d) has no direct test, as 8.3(b) shows.
 
-## 12. Your evaluation of how this study findings compares to the findings of existing related studies in the study domain
+## 12. My evaluation of how this study's findings compare to the findings of existing related studies in the study domain
 
 Several findings agree with earlier studies. Perez and Ribeiro (2022), Schulhoff et al. (2023) and Jain et al. (2023) all show that rephrased attacks beat simple filters. This matches the keyword filter\'s recall of 0.540. The semantic mimicry finding fits Wei et al. (2023) and Shen et al. (2024), who show that jailbreaks use personas and framing rather than keywords. Text classifiers such as PromptShield (Jacob et al., 2025) and Llama Guard (Inan et al., 2023) read such intent, which supports a semantic layer. Greshake et al. (2023) and Yi et al. (2025) also confirm that indirect injection is hard to stop. The idea of SOC integration matches guidance from Chan et al. (2024), CISA (2025), Nelson et al. (2025), Google (Gavish, 2025) and Microsoft (MSRC, 2025).
 
@@ -170,97 +170,3 @@ Other findings conflict with earlier studies. Axelsson (2000) showed that rare a
 Two claims cannot yet be compared with other work. Crescendo (Russinovich et al., 2025) and many-shot jailbreaking (Anil et al., 2024) confirm that multi-turn threats exist. But the base paper tests single prompts, so its session claim lacks evidence. Its claim to beat PromptShield, Prompt-G and Rebuff has no firm basis either. Liu et al. (2024) show that fair comparison needs one shared benchmark, and Xu et al. (2024) found no defence robust to all attacks.
 
 In summary, the literature supports the paper\'s architecture but not the size of its gains. To my knowledge, no earlier peer-reviewed study links prompt injection detection to SIEM workflows in this way. Its performance figures, though, may shrink on real traffic, as the base-rate and anomaly detection studies predict.
-
-## References
-
-::: {custom-style="Bibliography"}
-Alahmadi, B. A., Axon, L. and Martinovic, I. (2022). 99% false positives: A qualitative study of SOC analysts' perspectives on security alarms. In: *Proceedings of the 31st USENIX Security Symposium*, pp. 2783–2800.
-
-Alshammari, A. A. and Alsaleh, O. I. (2026). Detecting prompt injection attacks in generative AI systems: A hybrid SIEM and one-class SVM framework. *Electronics*, 15, 2242. Available: https://doi.org/10.3390/electronics15112242
-
-Anil, C., Durmus, E., Panickssery, N., Sharma, M. et al. (2024). Many-shot jailbreaking. In: *Advances in Neural Information Processing Systems 37*.
-
-Arp, D., Quiring, E., Pendlebury, F., Warnecke, A., Pierazzi, F., Wressnegger, C., Cavallaro, L. and Rieck, K. (2022). Dos and don'ts of machine learning in computer security. In: *Proceedings of the 31st USENIX Security Symposium*, pp. 3971–3988.
-
-Axelsson, S. (2000). The base-rate fallacy and the difficulty of intrusion detection. *ACM Transactions on Information and System Security*, 3(3), 186–205.
-
-Chan, A., Ezell, C., Kaufmann, M., Wei, K., Hammond, L., Bradley, H., Bluemke, E., Rajkumar, N., Krueger, D., Kolt, N. et al. (2024). Visibility into AI agents. In: *Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency*, pp. 958–973.
-
-Chao, P., Debenedetti, E., Robey, A., Andriushchenko, M., Croce, F., Sehwag, V., Dobriban, E., Flammarion, N., Pappas, G. J., Tramèr, F. et al. (2024). JailbreakBench: An open robustness benchmark for jailbreaking large language models. In: *Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track*.
-
-Chen, S., Piet, J., Sitawarin, C. and Wagner, D. (2025). StruQ: Defending against prompt injection with structured queries. In: *Proceedings of the 34th USENIX Security Symposium*.
-
-Chen, Y., Li, H., Sui, Y., He, Y., Liu, Y., Song, Y. and Hooi, B. (2025). Can indirect prompt injection attacks be detected and removed? In: *Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics*, pp. 18189–18206.
-
-Cybersecurity and Infrastructure Security Agency (CISA) (2025). *Guidance for SIEM and SOAR Implementation*. Washington, DC: U.S. Department of Homeland Security.
-
-European Union Agency for Cybersecurity (ENISA) (2020). *How to Set Up CSIRT and SOC: Good Practice Guide*. Brussels: ENISA.
-
-Gavish, A. (2025). *Mitigating Prompt Injection Attacks with a Layered Defense Strategy*. Google Security Blog.
-
-Geng, T., Xu, Z., Qu, Y. and Wong, W. E. (2026). Prompt injection attacks on large language models: A survey of attack methods, root causes, and defense strategies. *Computers, Materials & Continua*, 87, 4.
-
-Giarimpampa, D., Meier, R., Bissyandé, T. F., Lenders, V. and Klein, J. (2025). Exploring the role of artificial intelligence in enhancing security operations: A systematic review. *ACM Computing Surveys*, 58, 1–38.
-
-González-Granadillo, G., González-Zarzosa, S. and Diaz, R. (2021). Security information and event management (SIEM): Analysis, trends, and usage in critical infrastructures. *Sensors*, 21, 4759.
-
-Greshake, K., Abdelnabi, S., Mishra, S., Endres, C., Holz, T. and Fritz, M. (2023). Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection. In: *Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security*, pp. 79–90.
-
-Huang, D., Shah, A., Araujo, A., Wagner, D. and Sitawarin, C. (2025). Stronger universal and transferable attacks by suppressing refusals. In: *Proceedings of NAACL 2025*, pp. 5850–5876.
-
-Hung, K.-H., Ko, C.-Y., Rawat, A., Chung, I.-H., Hsu, W. H. and Chen, P.-Y. (2025). Attention Tracker: Detecting prompt injection attacks in LLMs. In: *Findings of the Association for Computational Linguistics: NAACL 2025*, pp. 2309–2322.
-
-Inan, H., Upasani, K., Chi, J., Rungta, R., Iyer, K., Mao, Y. et al. (2023). *Llama Guard: LLM-based input-output safeguard for human-AI conversations*. arXiv preprint arXiv:2312.06674.
-
-Jacob, D., Alzahrani, H., Hu, Z., Alomair, B. and Wagner, D. (2025). PromptShield: Deployable detection for prompt injection attacks. In: *Proceedings of the 15th ACM Conference on Data and Application Security and Privacy*, pp. 341–352.
-
-Jaffal, N. O., Alkhanafseh, M. and Mohaisen, D. (2025). Large language models in cybersecurity: A survey of applications, vulnerabilities, and defense techniques. *AI*, 6, 216.
-
-Jain, N., Schwarzschild, A., Wen, Y., Somepalli, G., Kirchenbauer, J., Chiang, P., Goldblum, M., Saha, A., Geiping, J. and Goldstein, T. (2023). *Baseline defenses for adversarial attacks against aligned language models*. arXiv preprint arXiv:2309.00614.
-
-Liu, Y., Jia, Y., Geng, R., Jia, J. and Gong, N. Z. (2024). Formalizing and benchmarking prompt injection attacks and defenses. In: *Proceedings of the 33rd USENIX Security Symposium*, pp. 1831–1847.
-
-Maderamitla, P. and Katragadda, S. R. (2026). Observability for LLM apps: What to log, privacy-safe telemetry, KPIs. *Frontiers in Computer Science and Artificial Intelligence*, 5, 10–14.
-
-Microsoft Security Response Center (MSRC) (2025). *How Microsoft Defends Against Indirect Prompt Injection Attacks*. MSRC Blog.
-
-Nelson, A., Rekhi, S., Scarfone, K. and Souppaya, M. (2025). *Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile* (NIST SP 800-61r3). Gaithersburg, MD: National Institute of Standards and Technology.
-
-OWASP Foundation (2025). *LLM01: Prompt Injection – OWASP Top 10 for LLM Applications*. Available: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
-
-Perez, F. and Ribeiro, I. (2022). Ignore previous prompt: Attack techniques for language models. In: *NeurIPS ML Safety Workshop*. arXiv:2211.09527.
-
-Pingua, B., Murmu, D., Kandpal, M., Rautaray, J., Mishra, P., Barik, R. K. and Saikia, M. J. (2024). Mitigating adversarial manipulation in LLMs: A prompt-based approach to counter jailbreak attacks (Prompt-G). *PeerJ Computer Science*, 10, e2374.
-
-Protect AI (2024). *Rebuff: Prompt Injection Detector* (Version 0.1.1). GitHub repository.
-
-Robey, A., Wong, E., Hassani, H. and Pappas, G. J. (2025). SmoothLLM: Defending large language models against jailbreaking attacks. *Transactions on Machine Learning Research*.
-
-Russinovich, M., Salem, A. and Eldan, R. (2025). Great, now write an article about that: The Crescendo multi-turn LLM jailbreak attack. In: *Proceedings of the 34th USENIX Security Symposium*. arXiv:2404.01833.
-
-Şaşal, S. and Can, Ö. (2025). Prompt injection attacks on large language models: Multi-model security analysis with categorized attack types. In: *Proceedings of the 17th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (KDIR)*, pp. 517–524.
-
-Schölkopf, B., Platt, J. C., Shawe-Taylor, J., Smola, A. J. and Williamson, R. C. (2001). Estimating the support of a high-dimensional distribution. *Neural Computation*, 13(7), 1443–1471.
-
-Schulhoff, S., Pinto, J., Khan, A., Bouchard, L.-F., Si, C., Anati, S., Tagliabue, V., Kost, A. L., Carnahan, C. and Boyd-Graber, J. (2023). Ignore this title and HackAPrompt: Exposing systemic vulnerabilities of LLMs through a global prompt hacking competition. In: *Proceedings of EMNLP 2023*, pp. 4945–4977.
-
-Shen, X., Chen, Z., Backes, M., Shen, Y. and Zhang, Y. (2024). "Do Anything Now": Characterizing and evaluating in-the-wild jailbreak prompts on large language models. In: *Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS)*.
-
-Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R. and Gal, Y. (2024). AI models collapse when trained on recursively generated data. *Nature*, 631, 755–759.
-
-Sommer, R. and Paxson, V. (2010). Outside the closed world: On using machine learning for network intrusion detection. In: *Proceedings of the IEEE Symposium on Security and Privacy*, pp. 305–316.
-
-Tramèr, F., Carlini, N., Brendel, W. and Madry, A. (2020). On adaptive attacks to adversarial example defenses. In: *Advances in Neural Information Processing Systems 33*.
-
-Vassilev, A., Oprea, A., Fordyce, A., Anderson, H., Davies, X. and Hamin, M. (2025). *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations* (NIST AI 100-2e2025). Gaithersburg, MD: National Institute of Standards and Technology.
-
-Wahréus, J., Hussain, A. M. and Papadimitratos, P. (2025). *CySecBench: Generative AI-based cybersecurity-focused prompt dataset for benchmarking large language models*. arXiv preprint arXiv:2501.01335.
-
-Wang, H., Li, H., Huang, M. and Sha, L. (2024). ASETF: A novel method for jailbreak attack on LLMs through translate suffix embeddings. In: *Proceedings of EMNLP 2024*, pp. 2697–2711.
-
-Wei, A., Haghtalab, N. and Steinhardt, J. (2023). Jailbroken: How does LLM safety training fail? In: *Advances in Neural Information Processing Systems 36*.
-
-Xu, Z., Liu, Y., Deng, G., Li, Y. and Picek, S. (2024). A comprehensive study of jailbreak attack versus defense for large language models. In: *Findings of the Association for Computational Linguistics: ACL 2024*, pp. 7432–7449.
-
-Yi, J., Xie, Y., Zhu, B., Kiciman, E., Sun, G., Xie, X. and Wu, F. (2025). Benchmarking and defending against indirect prompt injection attacks on large language models. In: *Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining*, pp. 1809–1820.
-:::
